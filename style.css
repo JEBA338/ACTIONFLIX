@@ -1,0 +1,173 @@
+/* Estilos generales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+
+body {
+  background: url('https://images.unsplash.com/photo-1502136969935-c182f9e26f87?auto=format&fit=crop&w=1470&q=80') no-repeat center center/cover;
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+
+  flex-direction: column;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url("paranetflix/fondo1.jpg!w700wp") no-repeat center center fixed;
+  background-size: cover;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.6);
+}
+
+.header-left,
+.header-center,
+.header-right {
+  flex: 1; 
+  display: flex;
+  align-items: center;
+}
+
+.header-center {
+  justify-content: center; 
+  font-size: 2rem;
+}
+
+.header-right {
+  justify-content: flex-end; 
+}
+
+#logoutBtn {
+  padding: 5px 10px;
+  font-size: 1rem;
+  background-color: #ff3b3f;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+  display: none; 
+}
+
+#logoutBtn:hover {
+  background-color: #ff1a1f;
+}
+
+
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.container {
+  background: rgba(0,0,0,0.85);
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 900px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ff3b3f;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #ff3b3f;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #ff1a1f;
+}
+
+.switch {
+  text-align: center;
+  margin-top: 10px;
+  cursor: pointer;
+  color: #ccc;
+  font-size: 0.9rem;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background: rgba(0,0,0,0.6);
+  font-size: 0.9rem;
+}
+
+/* Películas */
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.movie-card {
+  background: rgba(255,255,255,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  transition: transform 0.3s;
+  padding-bottom: 10px;
+}
+
+.movie-card img {
+  width: 100%;
+  display: block;
+}
+
+.movie-card h3 {
+  font-size: 1rem;
+  margin: 5px 0;
+}
+
+.movie-card a, .movie-card button.action-btn {
+  display: inline-block;
+  margin: 5px 2px;
+  padding: 5px 10px;
+  background-color: #ff3b3f;
+  color: #fff;
+  text-decoration: none;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.movie-card a:hover, .movie-card button.action-btn:hover {
+  background-color: #ff1a1f;
+}

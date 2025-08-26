@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ActionFlix - Recomendaciones de Películas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="header-left"></div>
+  <div class="header-left"></div>
+  
+  <div class="header-center">
+    <h1>ActionFlix</h1>
+  </div>
+
+  <div class="header-left"></div>
+  
+  <div class="header-right">
+    <button id="logoutBtn" style="display:none;">Cerrar Sesión</button>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <!-- Registro -->
+    <div id="register">
+      <h2>Registrarse</h2>
+      <input type="text" id="regName" placeholder="Nombre">
+      <input type="email" id="regEmail" placeholder="Correo">
+      <input type="password" id="regPassword" placeholder="Contraseña">
+      <button id="registerBtn">Registrarse</button>
+      <div class="switch" id="toLogin">¿Ya tienes cuenta? Inicia sesión</div>
+    </div>
+
+    <!-- Inicio de sesión -->
+    <div id="login" style="display:none;">
+      <h2>Iniciar Sesión</h2>
+      <input type="email" id="loginEmail" placeholder="Correo">
+      <input type="password" id="loginPassword" placeholder="Contraseña">
+      <button id="loginBtn">Iniciar Sesión</button>
+      <div class="switch" id="toRegister">¿No tienes cuenta? Regístrate</div>
+    </div>
+
+    <!-- Recomendaciones de películas -->
+    <div id="recommendations" style="display:none;">
+      <h2>Películas de Acción</h2>
+      <div id="movies" class="movies-grid"></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  &copy; 2025 ActionFlix | Recomendaciones de películas de acción
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
